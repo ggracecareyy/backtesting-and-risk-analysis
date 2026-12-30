@@ -1,0 +1,4 @@
+Backtesting and Risk Analysis | Python, pandas, NumPy, Matplotlib, yfinance
+
+• Built and backtested a long-only 20/50-day moving-average crossover strategy using five years of daily adjusted prices for five major US technology stocks, incorporating a one-day signal lag and 0.1% transaction costs.
+• Compared the strategy with buy-and-hold using annualised returns, volatility, Sharpe ratios and maximum drawdown; the strategy reduced volatility across all five stocks and lowered maximum drawdown in four of five, but underperformed on returns and Sharpe ratios.
